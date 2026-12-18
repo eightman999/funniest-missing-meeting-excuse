@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-MESSAGE = "Sorry I missed it, my calendar sent the invite to my weekend self and he declined."
+MESSAGE = "Sorry, I was in a meeting about missing meetings and it ran over into this one."
 
 
 def main() -> None:
